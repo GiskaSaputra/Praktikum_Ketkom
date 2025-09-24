@@ -1,0 +1,20 @@
+
+div{
+  background-color:rgb(152, 112, 18);
+  margin: 40px;
+  padding: 30px;
+  border: 1px solid;
+  padding: 10px;
+  box-shadow: 10px 10px #888888;
+  border-radius: 30px;
+}
+
+h2{
+  text-align: center;
+}
+
+img{
+  width: 30%;
+  border-radius: 30px;
+  align-items: center;
+}

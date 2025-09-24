@@ -1,0 +1,57 @@
+
+div{
+  margin: 30px;
+  padding: 20px;
+}
+
+.judul{
+  text-align: center;
+}
+.flex-container{
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.flex-container>div{
+  background-color: rgb(152, 112, 18);
+  color: rgb(0, 0, 0);
+  margin:10px;
+  text-align: center;
+  line-height: 50px;
+}
+
+.flex-content{
+  width: 350px;
+  border: 1px solid;
+  padding: 10px;
+  box-shadow: 10px 10px #888888;
+  border-radius: 30px;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+p{
+  font-size: 20px;
+}
+
+.gambar1{
+  width: 300px;
+  height: 200px;
+  border-radius: 30px;
+}
+
+.gambar2{
+  width: 300px;
+  height: 200px;
+  border-radius: 30px;
+}
+
+.gambar3{
+  width: 300px;
+  height: 200px;
+  border-radius: 30px;
+}

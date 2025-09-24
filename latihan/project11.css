@@ -1,0 +1,15 @@
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    background-color: aquamarine;
+    align-items: stretch;
+}
+
+.flex-container>div{
+    background-color: rgb(241, 241, 241);
+    color: rgb(0, 0, 0);
+    margin: 10px;
+    text-align: center;
+    line-height: 60px;
+    font-size: 40px;
+}

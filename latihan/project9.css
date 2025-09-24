@@ -1,0 +1,23 @@
+.kanan1 {
+    border: 3px solid gold;
+    float: right;
+    padding: 10px;
+}
+
+.kanan2 {
+    border: 3px solid saddlebrown;
+    clear: right;
+    padding: 10px;
+}
+
+.kiri1{
+    border: 3px solid darkblue;
+    float: left;
+    padding: 10px;
+}
+
+.kiri2{
+    border: 3px solid rgb(32, 160, 0);
+    clear: left;
+    padding: 10px;
+}

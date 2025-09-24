@@ -1,0 +1,10 @@
+div {
+    background-color: aqua;
+    width: 300px;
+    border: 15px solid firebrick;
+    padding: 50px;
+    margin: 40px;
+    
+
+    text-align: center;
+}

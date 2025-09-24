@@ -1,0 +1,24 @@
+div{
+    border: 5px solid rgb(0, 139, 132);
+}
+
+img{
+    width: 170px;
+    height: 170px;
+    margin: 20px;
+}
+
+h2{
+    clear: right;
+}
+.gambar1{
+    float: right;
+}
+
+.gambar2{
+    float: right;
+}
+
+.clearfix{
+    overflow: auto;
+}
